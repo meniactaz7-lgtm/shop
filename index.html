@@ -1,1 +1,324 @@
-code soon
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alpha Store — Your Shop, Online. Built for Chingola.</title>
+<meta name="description" content="Alpha Store gives Chingola's shops, salons and restaurants a real online store with Mobile Money built in. No coding, no card machine — just organized orders.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="grain"></div>
+
+<!-- ===== NAV ===== -->
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="brand">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="28" height="28">
+          <path d="M16 2 L29 9 V23 L16 30 L3 23 V9 Z" fill="none" stroke="currentColor" stroke-width="2"/>
+          <path d="M16 2 V30 M3 9 L29 23 M29 9 L3 23" stroke="currentColor" stroke-width="1" opacity="0.5"/>
+        </svg>
+      </span>
+      <span class="brand-name">Alpha Store</span>
+    </a>
+    <nav class="main-nav" aria-label="Primary">
+      <a href="#how">How it works</a>
+      <a href="#features">Features</a>
+      <a href="#beta">Beta launch</a>
+      <a href="#contact" class="nav-cta">Get early access</a>
+    </nav>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Copperbelt · Chingola</p>
+        <h1 class="hero-title">
+          Stop losing orders<br>
+          in your WhatsApp inbox.
+        </h1>
+        <p class="hero-sub">
+          Alpha Store gives Chingola shops, salons and restaurants a real online store —
+          with Mobile Money built in. No coding. No card machine.
+          Just orders you can actually keep track of.
+        </p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">Get free access</a>
+          <a href="#how" class="btn btn-ghost">See how it works</a>
+        </div>
+        <p class="hero-note">Free for the first 10 businesses in Chingola — no card required.</p>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="ticket-machine">
+          <div class="ticket-slot"></div>
+          <div class="ticket-window">
+            <div class="ticket-stream" id="ticketStream">
+              <!-- tickets injected by JS -->
+            </div>
+          </div>
+          <div class="ticket-label">Live orders</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== BEFORE / AFTER ===== -->
+  <section class="problem" id="problem">
+    <div class="wrap">
+      <p class="section-eyebrow">The problem</p>
+      <h2 class="section-title">A shop owner doesn't care that you built a platform.<br>They care about results.</h2>
+
+      <div class="compare">
+        <div class="compare-card compare-before">
+          <span class="compare-tag">Before</span>
+          <ul>
+            <li>Customers only find you through WhatsApp and Facebook</li>
+            <li>Orders are written by hand, or lost in the chat</li>
+            <li>No way to show your full stock at once</li>
+            <li>You look like "just a WhatsApp seller"</li>
+          </ul>
+        </div>
+        <div class="compare-arrow" aria-hidden="true">
+          <svg width="40" height="24" viewBox="0 0 40 24"><path d="M0 12H38M38 12L27 1M38 12L27 23" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+        </div>
+        <div class="compare-card compare-after">
+          <span class="compare-tag">After</span>
+          <ul>
+            <li>Customers browse your shop on one link, any time</li>
+            <li>Every order lands in one organized list</li>
+            <li>Your products, prices and stock, always visible</li>
+            <li>You look like a real, trusted business</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== HOW IT WORKS ===== -->
+  <section class="how" id="how">
+    <div class="wrap">
+      <p class="section-eyebrow">The process</p>
+      <h2 class="section-title">From zero to open for business.</h2>
+
+      <ol class="steps">
+        <li class="step">
+          <span class="step-num">01</span>
+          <h3>Create your shop</h3>
+          <p>Add your business name, location in Chingola, and WhatsApp number. Takes about five minutes.</p>
+        </li>
+        <li class="step">
+          <span class="step-num">02</span>
+          <h3>List your products</h3>
+          <p>Snap a photo, set a price in Kwacha, add how many you have. No design skill needed.</p>
+        </li>
+        <li class="step">
+          <span class="step-num">03</span>
+          <h3>Share your link</h3>
+          <p>Send your shop link on WhatsApp, Facebook or Instagram. Customers browse and order themselves.</p>
+        </li>
+        <li class="step">
+          <span class="step-num">04</span>
+          <h3>Get paid</h3>
+          <p>Customers pay by MTN or Airtel Mobile Money. You see the payment and the order together, instantly.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ===== FEATURES ===== -->
+  <section class="features" id="features">
+    <div class="wrap">
+      <p class="section-eyebrow">What you get</p>
+      <h2 class="section-title">Built for how business actually happens here.</h2>
+
+      <div class="feature-grid">
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M9 18h6"/></svg>
+          </div>
+          <h3>Mobile Money built in</h3>
+          <p>MTN and Airtel Money, connected to checkout from day one. No separate app or POS device.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 20V10M12 20V4M20 20v-7"/></svg>
+          </div>
+          <h3>Works on any phone</h3>
+          <p>Light on data, no app download required. Built for the network you actually have, not the one adverts assume.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 4v16"/></svg>
+          </div>
+          <h3>One order list, not five chats</h3>
+          <p>Every order, whoever it's from, lands in a single organized list — with what was bought, by whom, and whether it's paid.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+          </div>
+          <h3>A shop that's always open</h3>
+          <p>Your link works at midnight or on a public holiday. Customers browse and order even when you're closed.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17l5-5 4 4 8-9"/></svg>
+          </div>
+          <h3>See what's actually selling</h3>
+          <p>A simple daily view of your best sellers and total orders — the numbers you need, without the clutter.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3l2.5 5.5L20 9l-4 4 1 6-5-3-5 3 1-6-4-4 5.5-.5z"/></svg>
+          </div>
+          <h3>No setup fee for founding shops</h3>
+          <p>The first businesses in Chingola get full access free while we build this together.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WHY CHINGOLA ===== -->
+  <section class="why">
+    <div class="wrap why-grid">
+      <div class="why-copy">
+        <p class="section-eyebrow">Why here first</p>
+        <h2 class="section-title">Built in Chingola, for Chingola.</h2>
+        <p class="why-text">
+          Alpha Store isn't launching everywhere at once. We're starting with a small
+          number of real shops here in Chingola — listening to what breaks, what's
+          missing, and what actually helps you sell — before opening this up further.
+        </p>
+        <blockquote class="quote-placeholder">
+          "<span class="editable">[ This space is for a quote from your first shop owner once you have one — real feedback sells better than any headline. ]</span>"
+        </blockquote>
+      </div>
+      <div class="why-stats">
+        <div class="stat">
+          <span class="stat-num" data-count="10">0</span>
+          <span class="stat-label">Founding businesses we're onboarding first</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num" data-count="3">0</span>
+          <span class="stat-label">Months free access for founding shops</span>
+        </div>
+        <div class="stat">
+          <span class="stat-num" data-count="0">0</span>
+          <span class="stat-label">Card machines required</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== BETA / PRICING ===== -->
+  <section class="beta" id="beta">
+    <div class="wrap">
+      <p class="section-eyebrow">Founding offer</p>
+      <h2 class="section-title">The first 10 shops in Chingola, free for 3 months.</h2>
+
+      <div class="beta-card">
+        <div class="beta-card-main">
+          <span class="beta-badge">Limited to 10 businesses</span>
+          <h3>Founding Partner</h3>
+          <p class="beta-price">Free <span>for 3 months, then a simple monthly fee</span></p>
+          <ul class="beta-list">
+            <li>Your own shop, live on a shareable link</li>
+            <li>Unlimited products and orders</li>
+            <li>MTN &amp; Airtel Mobile Money checkout</li>
+            <li>Direct line to us — features you ask for, we build</li>
+            <li>Help setting up your first products, in person</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary">Claim your spot</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="contact" id="contact">
+    <div class="wrap contact-grid">
+      <div class="contact-copy">
+        <p class="section-eyebrow">Get started</p>
+        <h2 class="section-title">Request early access.</h2>
+        <p>Tell us about your business. We'll reach out on WhatsApp within a day to get you set up.</p>
+      </div>
+
+      <form class="contact-form" id="accessForm">
+        <div class="form-row">
+          <label for="ownerName">Your name</label>
+          <input type="text" id="ownerName" name="ownerName" required autocomplete="name">
+        </div>
+        <div class="form-row">
+          <label for="bizName">Business name</label>
+          <input type="text" id="bizName" name="bizName" required>
+        </div>
+        <div class="form-row">
+          <label for="phone">WhatsApp number</label>
+          <input type="tel" id="phone" name="phone" placeholder="+260 ..." required autocomplete="tel">
+        </div>
+        <div class="form-row">
+          <label for="bizType">Type of business</label>
+          <select id="bizType" name="bizType" required>
+            <option value="" disabled selected>Select one</option>
+            <option>Clothing</option>
+            <option>Electronics</option>
+            <option>Beauty &amp; salon</option>
+            <option>Restaurant / food</option>
+            <option>Other small shop</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">Request early access</button>
+        <p class="form-note" id="formNote" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="22" height="22">
+          <path d="M16 2 L29 9 V23 L16 30 L3 23 V9 Z" fill="none" stroke="currentColor" stroke-width="2"/>
+        </svg>
+      </span>
+      <span>Alpha Store</span>
+    </div>
+    <p class="footer-tagline">Built on the Copperbelt. Starting in Chingola.</p>
+    <div class="footer-links">
+      <a href="#how">How it works</a>
+      <a href="#features">Features</a>
+      <a href="#beta">Beta launch</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <p class="footer-copy">&copy; <span id="year"></span> Alpha Store. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
